@@ -1,0 +1,7 @@
+*.blend binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.md text eol=lf
+*.html text eol=lf
+*.txt text eol=lf
